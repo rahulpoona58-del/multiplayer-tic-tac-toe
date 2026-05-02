@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Game</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>Multiplayer Tic Tac Toe</h1>
+
+<div id="mainContainer">
+
+  <!-- LEFT SIDE -->
+  <div id="gameSection">
+
+    <div id="topBar">
+      <input id="roomInput" placeholder="Room ID">
+      <button onclick="joinRoom()">Join Room</button>
+      <button onclick="restartGame()">Restart</button>
+    </div>
+
+    <h2 id="status"></h2>
+
+    <!-- ✅ NAME BASED SCORE -->
+    <h3 id="scoreBoard">Player: 0 | Opponent: 0</h3>
+
+    <div id="board"></div>
+
+  </div>
+
+  <!-- RIGHT SIDE CHAT -->
+  <div id="chatSection">
+
+    <h3>💬 Chat</h3>
+
+    <div id="chatBox"></div>
+
+    <div id="chatInput">
+      <input id="msg" placeholder="Type message...">
+      <button onclick="sendMsg()">Send</button>
+    </div>
+
+  </div>
+
+</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
